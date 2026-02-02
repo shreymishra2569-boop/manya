@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+
+<style>
+body {
+    background-color: #f8c8dc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #ddd;
+    margin-left: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div style="font-size:40px;">🐻‍❄️💖</div>
+    <h2>manya will you be my valentine?</h2>
+
+    <button id="yesBtn" onclick="yesClicked()">Yes</button>
+    <button id="noBtn" onmouseover="moveNo()">No</button>
+</div>
+
+<script>
+function moveNo() {
+    const noBtn = document.getElementById("noBtn");
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * 80 + "%";
+    noBtn.style.top = Math.random() * 80 + "%";
+}
+
+function yesClicked() {
+    document.body.innerHTML = `
+        <h1>YAYYY!! 🎉💖</h1>
+        <p>You just made my day 😭✨</p>
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="200">
+    `;
+}
+</script>
+
+</body>
+</html>
+
